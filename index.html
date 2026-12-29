@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="es" data-bs-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Instantes Naturales | Galería fotográfica</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous" defer></script>
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <a class="skip" href="#coleccion">Ir a la colección</a>
+    <header class="container d-flex justify-content-between align-items-center py-3">
+        <span class="brand">Instantes Naturales</span>
+        <button id="tema" class="btn btn-outline-success btn-sm" type="button" aria-pressed="false">Modo oscuro</button>
+    </header>
+    <main class="container">
+        <div class="intro row align-items-end gy-3 py-4">
+            <div class="col-12 col-lg-8">
+                <p class="eyebrow">UNA PAUSA PARA MIRAR</p>
+                <h1>La naturaleza, de cerca.</h1>
+            </div>
+            <p class="col-12 col-lg-4 intro-copy">Seis paisajes para descubrir sin prisa. Explora las fotos con el ratón, el teclado o tocando la pantalla.</p>
+        </div>
+        <div class="viewer card p-2">
+            <div id="image" role="status" aria-live="polite" aria-atomic="true">Selecciona una fotografía para verla aquí.</div>
+            <div class="viewer-controls d-flex flex-wrap justify-content-end gap-2">
+            <button id="ampliar" class="btn btn-success btn-sm" type="button" disabled>Ampliar foto</button>
+            <button id="restablecer" class="btn btn-outline-secondary btn-sm" type="button">Restablecer imagen</button>
+            </div>
+        </div>
+        <section aria-labelledby="coleccion">
+            <div class="collection-head d-flex flex-column flex-sm-row align-items-sm-center justify-content-between gap-3">
+                <div>
+                    <h2 id="coleccion">Explora la colección</h2>
+                    <p>Usa Tab o las flechas para recorrer las fotografías.</p>
+                </div>
+                <div class="filter">
+                    <label for="categoria">Filtrar paisajes</label>
+                    <select id="categoria" class="form-select form-select-sm">
+                        <option value="todos">Todos</option>
+                        <option value="tierra">Tierra</option>
+                        <option value="agua">Agua</option>
+                    </select>
+                </div>
+            </div>
+            <p id="resultado" role="status">6 fotografías disponibles.</p>
+            <div class="gallery row row-cols-2 row-cols-md-3 row-cols-lg-6 g-3">
+                <figure class="col" data-categoria="tierra">
+                    <button class="photo btn p-0" type="button" aria-pressed="false">
+                        <img class="preview img-fluid" src="https://images.unsplash.com/photo-1472396961693-142e6e269027?w=1200&amp;q=80" alt="Pinos verdes al pie de una pared de roca iluminada por el sol." width="1200" height="800">
+                    </button>
+                    <figcaption><span>01</span> Bosque</figcaption>
+                </figure>
+                <figure class="col" data-categoria="tierra">
+                    <button class="photo btn p-0" type="button" aria-pressed="false">
+                        <img class="preview img-fluid" src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=1200&amp;q=80" alt="Cordillera bajo nubes blancas y un valle con pinos en primer plano." width="1200" height="800">
+                    </button>
+                    <figcaption><span>02</span> Montañas</figcaption>
+                </figure>
+                <figure class="col" data-categoria="agua">
+                    <button class="photo btn p-0" type="button" aria-pressed="false">
+                        <img class="preview img-fluid" src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?w=1200&amp;q=80" alt="Cabaña de madera junto a un lago que refleja las montañas." width="1200" height="800">
+                    </button>
+                    <figcaption><span>03</span> Lago</figcaption>
+                </figure>
+                <figure class="col" data-categoria="agua">
+                    <button class="photo btn p-0" type="button" aria-pressed="false">
+                        <img class="preview img-fluid" src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=1200&amp;q=80" alt="Olas turquesas sobre una playa de arena al atardecer." width="1200" height="800">
+                    </button>
+                    <figcaption><span>04</span> Mar</figcaption>
+                </figure>
+                <figure class="col" data-categoria="tierra">
+                    <button class="photo btn p-0" type="button" aria-pressed="false">
+                        <img class="preview img-fluid" src="https://images.unsplash.com/photo-1509316785289-025f5b846b35?w=1200&amp;q=80" alt="Mesetas de roca rojiza en un desierto bajo el cielo azul." width="1200" height="800">
+                    </button>
+                    <figcaption><span>05</span> Desierto</figcaption>
+                </figure>
+                <figure class="col" data-categoria="agua">
+                    <button class="photo btn p-0" type="button" aria-pressed="false">
+                        <img class="preview img-fluid" src="https://images.unsplash.com/photo-1432405972618-c60b0225b8f9?w=1200&amp;q=80" alt="Cascada de varios saltos entre vegetación verde y rocas." width="1200" height="800">
+                    </button>
+                    <figcaption><span>06</span> Cascada</figcaption>
+                </figure>
+            </div>
+        </section>
+    </main>
+    <footer class="container d-flex flex-column flex-md-row justify-content-between gap-2 py-3">
+        <p>Fotografías de naturaleza · <a href="https://unsplash.com/">Fotografías de Unsplash</a></p>
+        <p>Proyecto final de desarrollo web · Bootstrap 5.3.3</p>
+    </footer>
+    <div class="modal fade" id="photoModal" role="dialog" tabindex="-1" aria-labelledby="modalTitle" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered modal-lg">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h2 class="modal-title fs-5" id="modalTitle">Fotografía ampliada</h2>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+                </div>
+                <div class="modal-body"><img id="modalImage" class="img-fluid w-100 rounded" src="https://images.unsplash.com/photo-1472396961693-142e6e269027?w=1200&amp;q=80" alt="Pinos verdes al pie de una pared de roca iluminada por el sol."></div>
+                <div class="modal-footer"><button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button></div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
